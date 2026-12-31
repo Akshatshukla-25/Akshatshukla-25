@@ -4,12 +4,12 @@
 <tr>
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · akshatshukla-25</sub></p>
-<h1>Akshat</h1>
+<h1>Akshat Shukla</h1>
 <h2>Frontend or full-stack engineer</h2>
 <p>Debugging my code and my life, one bug at a time.</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
-<p><a href="https://github.com/akshatshukla-25">GitHub</a></p>
+<p><a href="https://akshatshukla-25.github.io/">Personal website</a> · <a href="https://github.com/akshatshukla-25">GitHub</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/214451237?u=0f55cacf1fcccbadf9e3bb46d3451f9ce356a685&amp;v=4" width="180" alt="Akshat GitHub avatar" />
